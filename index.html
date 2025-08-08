@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shaheen Quiz - Chapter 16</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="app-container">
+        <!-- Pantalla de Inicio -->
+        <div id="login-screen">
+            <header class="main-header">
+                <h1>SHAHEEN SCHOOL AND COACHING CENTER</h1>
+            </header>
+            <main class="login-body">
+                <h2 class="urdu-title">معلومات درج کریں</h2>
+                
+                <div class="input-group">
+                    <label for="name-entry" class="urdu-label">:آپ کا نام (Your Name)</label>
+                    <input type="text" id="name-entry" class="styled-entry" autocomplete="name">
+                </div>
+    
+                <div class="input-group">
+                    <label for="phone-entry" class="urdu-label">:فون نمبر (Phone Number)</label>
+                    <input type="text" id="phone-entry" class="styled-entry" autocomplete="tel">
+                </div>
+                
+                <button id="start-quiz-btn" class="action-btn">کوئز شروع کریں (Start Quiz)</button>
+            </main>
+            <footer class="main-footer">
+                <p>For more details, contact us: 03138682068</p>
+            </footer>
+        </div>
+
+        <!-- Pantalla del Cuestionario (Oculta al inicio) -->
+        <div id="quiz-screen" class="hidden">
+            <header class="quiz-header">
+                <div class="welcome-section">
+                    <p id="welcome-message"></p>
+                    <h2 id="chapter-title">Chapter 16: Chemical Industries - کیمیکل انڈسٹریز</h2>
+                </div>
+                <button id="view-record-btn" class="view-record-btn">View Record</button>
+            </header>
+            <main class="quiz-body">
+                <div class="status-bar">
+                    <span id="progress-label">Question: 1 / 60</span>
+                    <span id="score-label">Score: 0</span>
+                </div>
+                <div class="question-container">
+                    <p id="question-eng"></p>
+                    <p id="question-urdu" class="urdu-question"></p>
+                </div>
+                <div id="options-container" class="options-container">
+                    <button class="option-btn"></button>
+                    <button class="option-btn"></button>
+                    <button class="option-btn"></button>
+                    <button class="option-btn"></button>
+                </div>
+                <div class="feedback-container">
+                    <p id="feedback-label"></p>
+                </div>
+            </main>
+        </div>
+    </div>
+    
+    <!-- Modals (Pop-ups) -->
+    <div id="results-modal" class="modal-overlay hidden">
+        <div class="modal-content">
+            <h2 id="results-title">Quiz Finished!</h2>
+            <p id="results-text"></p>
+            <button id="restart-quiz-btn" class="action-btn">Restart Quiz</button>
+        </div>
+    </div>
+    
+    <div id="record-modal" class="modal-overlay hidden">
+        <div class="modal-content">
+            <span id="close-record-modal" class="close-btn">&times;</span>
+            <h2>--- Player Record ---</h2>
+            <p id="record-name"></p>
+            <p id="record-phone"></p>
+            <p id="record-attempted"></p>
+            <p id="record-correct"></p>
+            <p id="record-incorrect"></p>
+            <p id="record-score"></p>
+            <p id="record-percentage"></p>
+            <button id="print-record-btn" class="action-btn-secondary">Print Record</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
